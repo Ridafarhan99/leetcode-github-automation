@@ -112,8 +112,6 @@ class LeetCodeClient:
         if result.get("errors"):
             raise RuntimeError(result["errors"])
 
-        print("Full GraphQL response:", result)
-
         return result.get("data", {}).get("submissionDetails")
 
     def check_login(self):
